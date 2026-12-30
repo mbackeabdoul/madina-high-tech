@@ -16,8 +16,8 @@ Site e-commerce multi-pages de produits électroniques réalisé avec **HTML5**,
 ## Aperçu local
 
 ```bash
-git clone https://github.com/mbackeabdoul/Mini-Projet-Bootstrap.git
-cd Mini-Projet-Bootstrap
+git clone https://github.com/mbackeabdoul/madina-high-tech.git
+cd madina-high-tech
 # Ouvrir index.html dans votre navigateur
 ```
 
